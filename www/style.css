@@ -1,0 +1,63 @@
+body { /* Page base style */
+	font-family: sans-serif; /* Simple readable font */
+	background: #f5f5f5; /* Light gray background */
+	margin: 0; /* Remove default margin */
+	padding: 0; /* Remove default padding */
+} /* End body */
+
+#chat-container { /* Main app box */
+	max-width: 400px; /* Keep it small and simple */
+	margin: 40px auto; /* Center with top spacing */
+	background: #fff; /* White background */
+	border-radius: 8px; /* Rounded corners */
+	box-shadow: 0 2px 8px #0001; /* Soft shadow */
+	padding: 16px; /* Inner padding */
+	display: flex; /* Use flex layout */
+	flex-direction: column; /* Stack children vertically */
+	gap: 8px; /* Small spacing between sections */
+} /* End container */
+
+#messages { /* Message list area */
+	flex: 1; /* Take remaining space */
+	min-height: 200px; /* Minimum height */
+	max-height: 300px; /* Maximum height */
+	overflow-y: auto; /* Scroll when too many messages */
+	margin-bottom: 8px; /* Space above the input */
+} /* End messages */
+
+.user { /* User message */
+	text-align: right; /* Align to the right */
+	color: #1976d2; /* Blue text */
+	margin: 4px 0; /* Small vertical spacing */
+} /* End user */
+
+.bot { /* Bot message */
+	text-align: left; /* Align to the left */
+	color: #333; /* Dark gray text */
+	margin: 4px 0; /* Small vertical spacing */
+} /* End bot */
+
+#chat-form { /* Input row */
+	display: flex; /* Put input and button in one row */
+	gap: 4px; /* Small gap between them */
+} /* End form */
+
+#user-input { /* Text input */
+	flex: 1; /* Use available width */
+	padding: 8px; /* Inner spacing */
+	border: 1px solid #ccc; /* Light border */
+	border-radius: 4px; /* Rounded corners */
+} /* End input */
+
+button { /* Send button */
+	padding: 8px 16px; /* Size */
+	border: none; /* No border */
+	background: #1976d2; /* Blue background */
+	color: #fff; /* White text */
+	border-radius: 4px; /* Rounded corners */
+	cursor: pointer; /* Pointer cursor */
+} /* End button */
+
+button:hover { /* Hover state */
+	background: #1565c0; /* Slightly darker blue */
+} /* End hover */
